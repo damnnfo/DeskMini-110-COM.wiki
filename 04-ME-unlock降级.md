@@ -20,9 +20,9 @@ exit后进入系统，管理员运行Intel Flash Programming Tool，输入fptw64
 
 6） 用UEFITool打开H11STXC7.20 BIOS，Intel image→ME region右键Extract as is...，另存11.6版的ME region为me_fix.bin，注意检查大小是1.98M的。
 
-7） 管理员运行FPT，输入fptw64 -me -f me_fix.bin写入提取的旧版ME，重启
+7） 管理员运行FPT，输入fptw64 -me -f me_fix.bin写入提取的旧版ME，关机..
 
-8） 进入grub，输入命令setup_var 0x28 0x00（和setup_var 0x29 0x01这项默认是启用的）来禁用Me FW Image Re-Flash，重启
+8） 进入grub，输入命令setup_var 0x28 0x00（和setup_var 0x29 0x01这项默认是启用的）来禁用Me FW Image Re-Flash，exit
 
 9） 管理员运行FPT，输入fptw64 -greset重置，重启
 
