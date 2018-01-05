@@ -44,4 +44,4 @@ exit后进入系统，管理员运行Intel Flash Programming Tool，输入fptw64
 
 至此，ME降级完成。后面可以用MEInfo和MEManuf检查ME的运行状态。
 
-9） 重启，打开FPT，输入fptw64 -greset重置ME ？
+x） 重启，打开FPT，输入fptw64 -greset重置ME ？
