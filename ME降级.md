@@ -42,6 +42,7 @@ exit后进入系统，管理员运行Intel Flash Programming Tool，输入fptw64
 8） 进入grub，输入命令setup_var 0x28 0x00，禁用Me FW Image Re-Flash，修改后可以用setup_var 0x28查看值是否是0x00即禁用
 
 
-至此，ME降级完成。后面可以用MEInfo和MEManuf检查ME的运行状态。
+至此，ME降级完成，进入windows后可以用MEInfo和MEManuf检查ME的运行状态。
+命令分别是“MEInfoWin64 -verbose”和“MEManufWin64 -verbose”
 
 x） 重启，打开FPT，输入fptw64 -greset重置ME ？
