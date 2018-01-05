@@ -13,5 +13,5 @@ UEFI 全称为 unified extensible firmware interface（统一可扩展固件接�
 
 6）        UEFI GOP(Graphic Output Protocol)，图形输出协议驱动程序，通用
 
-7）        VBIOS 视频BIOS，核显iGPU用，不通用（不同主板显卡输出接口不同）
+7）        VBIOS 视频BIOS，Intel核显用，不同型号主板不通用（不同主板显卡输出接口不同）
 
