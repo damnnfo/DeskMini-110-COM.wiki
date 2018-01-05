@@ -1,0 +1,12 @@
+A）下载同品牌Z370主板的BIOS，用MMTool_5.07打开并提取Cfl处理器的微码
+先在CPU Patch选项卡选中CPU ID 06EB项，按CPU Patch->Patch file->Extract a Patch Data->Apply操作，提取的微码另存为06EB.bin
+
+B）下载deskmini的BIOS 7.20版，用MMTool_5.07打开bios rom，
+先在CPU Patch选项卡选中CPU ID 06E3项，按CPU Patch->Delete a Patch Data->Apply操作，选中CPU ID 06E3项删除对SKL处理器的支持；
+因为该BIOS只能存放2个处理器微码。
+
+C）再选择刚才导出的06EB.bin，按CPU Patch->Patch file->Insert a Patch Data->Apply，添加对Cfl处理器的支持；
+
+D）另存为H11STXC7.20mod.rom
+
+注意，修改后的BIOS只支持KBL和CFL处理器，如果要支持SKL、请自行修改。
