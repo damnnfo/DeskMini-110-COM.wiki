@@ -37,12 +37,11 @@ exit后进入系统，管理员运行Intel Flash Programming Tool，输入fptw64
 
 6） 用UEFITool打开H11STXC7.20 BIOS，Intel image→ME region右键Extract as is...，另存11.6版的ME region --me_fix.bin，注意检查大小是1.98M的。
 
-7） 打开FPT，输入fptw64 -me -f me_fix.bin，重启
+7） 打开FPT，输入fptw64 -me -f me_fix.bin写入提取的旧版ME，重启
 
-8） 进入grub，输入命令setup_var 0x28 0x00，禁用Me FW Image Re-Flash，修改后可以用setup_var 0x28查看值是否是0x00即禁用
+8） 进入grub，输入命令setup_var 0x28 0x00（和setup_var 0x29 0x01）来禁用Me FW Image Re-Flash，重启
 
-
-至此，ME降级完成，进入windows后可以用MEInfo和MEManuf检查ME的运行状态。
+9） 开机进入windows后可以用MEInfo和MEManuf检查ME的运行状态。
 命令分别是“MEInfoWin64 -verbose”和“MEManufWin64 -verbose”
 
-x） 重启，打开FPT，输入fptw64 -greset重置ME ？
+X） 打开FPT，输入fptw64 -greset重置ME，重启 ？
