@@ -18,3 +18,5 @@ UEFI 全称为 unified extensible firmware interface（统一可扩展固件接�
 7）        VBIOS 视频BIOS，Intel核显用，不同型号主板不通用（不同主板显卡输出接口不同）
 
 8）        Intel Management Engine(Intel ME)英特尔管理引擎，100/200系主板的ME固件版本都是v11.x。一般情况下，不建议手动升级ME固件。
+
+9）        AFUWIN，AMI官方的BIOS刷新工具，可以在Windows下备份或刷写BIOS
