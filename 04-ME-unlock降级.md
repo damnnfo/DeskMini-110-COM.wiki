@@ -8,7 +8,7 @@ Advanced→PCH-FW Configuration→Firwmware Update Configuration下查看Me FW I
 3） 用IRFExtractor打开Section_PE32_image_Setup_Setup_body.efi提前文本Section_PE32_image_Setup_Setup_body IFR.txt
 
 4） 用文本编辑器打开Section_PE32_image_Setup_Setup_body IFR.txt，查找re-flash
-返回结果“One Of: Me FW Image Re-Flash, VarStoreInfo (VarOffset/VarName): 0x28, VarStore: 0x1, QuestionId: 0x11D, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 E3 03 E4 03 1D 01 01 00 28 00 10 10 00 01 00}”，这里0x28就是我们要修改的变量地址，默认值0x00禁用、0x01是启用；“One Of: Local FW Update, VarStoreInfo (VarOffset/VarName): 0x29, VarStore: 0x1, QuestionId: 0x11E, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 E5 03 E6 03 1E 01 01 00 29 00 10 10 00 01 00}”也会用到。
+返回结果“One Of: Me FW Image Re-Flash, VarStoreInfo (VarOffset/VarName): 0x28, VarStore: 0x1, QuestionId: 0x11D, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 E3 03 E4 03 1D 01 01 00 28 00 10 10 00 01 00}”，这里0x28就是我们要修改的变量地址，默认值0x00禁用、0x01是启用；“One Of: Local FW Update, VarStoreInfo (VarOffset/VarName): 0x29, VarStore: 0x1, QuestionId: 0x11E, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 E5 03 E6 03 1E 01 01 00 29 00 10 10 00 01 00}”，0x29这个地址也会用到。
 
 5）下载网盘里的efi boot (grub)，解压缩放在U盘根目录下(\efi\boot\bootx64.efi)，重启电脑进入grub：
 输入命令setup_var 0x28，返回值是0X00，即默认禁用Me FW Image Re-Flash；
@@ -22,9 +22,11 @@ exit后进入系统，管理员运行Intel Flash Programming Tool，输入fptw64
 
 7） 打开FPT，输入fptw64 -me -f me_fix.bin写入提取的旧版ME，重启
 
-8） 进入grub，输入命令setup_var 0x28 0x00（和setup_var 0x29 0x01）来禁用Me FW Image Re-Flash，重启
+8） 进入grub，输入命令setup_var 0x28 0x00（和setup_var 0x29 0x01这项默认是启用的）来禁用Me FW Image Re-Flash，重启
 
-9） 开机进入windows后可以用MEInfo和MEManuf检查ME的运行状态。
+9） 打开FPT，输入fptw64 -greset重置ME，重启
+
+10） 开机进入windows后可以用MEInfo和MEManuf检查ME的运行状态。
 命令分别是“MEInfoWin64 -verbose”和“MEManufWin64 -verbose”
 
-X） 打开FPT，输入fptw64 -greset重置ME，重启 ？
+ 
