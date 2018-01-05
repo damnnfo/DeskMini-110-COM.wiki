@@ -1,3 +1,5 @@
+Deskmini 110的BIOS ROM是8MB的，结构是Flash_Descriptor_region 4KB + GbE_region 8KB + ME_region 1.9XMB + BIOS_region 6MB。
+
 UEFI 全称为 unified extensible firmware interface（统一可扩展固件接口）
 
 1）        MMTool_5.07修改版， Win10下菜单正常显示（原版因为兼容性问题，在Win10系统菜单显示不完整）—用于修改AMI BIOS的官方工具
@@ -14,4 +16,3 @@ UEFI 全称为 unified extensible firmware interface（统一可扩展固件接�
 6）        UEFI GOP(Graphic Output Protocol)，图形输出协议驱动程序，通用
 
 7）        VBIOS 视频BIOS，Intel核显用，不同型号主板不通用（不同主板显卡输出接口不同）
-
