@@ -1,6 +1,6 @@
 1） 用AMIBCP64_5.02打开H11STXC7.30 BIOS ROM，在Setup Configuration选项卡里
 Advanced→PCH-FW Configuration→Firwmware Update Configuration下查看Me FW Image Re-Flash，
-该项无法在BIOS里查看修改，被华擎隐藏了。
+但该项无法在BIOS里查看修改，被华擎隐藏了。
 
 2） 用UEFITool打开H11STXC7.30，Ctrl+F搜索文本re-flash，
 返回查询结果点击选中，右键Extract body…，另存为Section_PE32_image_Setup_Setup_body.efi
@@ -27,11 +27,13 @@ Advanced→PCH-FW Configuration→Firwmware Update Configuration下查看Me FW I
 0x27C0B 				End One Of {29 02}`  
 其中One Of: Me FW Image Re-Flash, VarStoreInfo (VarOffset/VarName): 0x28，0x28就是我们要修改的地址，默认值0x0禁用，0x1是启用
 
-5） 下载网盘里的efi boot (grub)，解压缩放在U盘根目录下(\efi\boot\bootx64.efi)，重启电脑进入grub
-输入命令setup_var 0x28，返回值是0X00，即默认禁用Me FW Image Re-Flash
-输入命令setup_var 0x28，返回值是0X00，即默认启用Local FW Update
+5） 下载网盘里的efi boot (grub)，解压缩放在U盘根目录下(\efi\boot\bootx64.efi)，重启电脑进入grub：
+输入命令setup_var 0x28，返回值是0X00，即默认禁用Me FW Image Re-Flash；
+输入命令setup_var 0x28，返回值是0X00，即默认启用Local FW Update；
+
 然后输入命令setup_var 0x28 0x01和setup_var 0x29 0x01启用Me FW Image Re-Flash；注意单独输入命令setup_var 0x28 0x01是不行的。
-exit后进入系统，管理员运行Intel Flash Programming Tool，输入fptw64 -d me.bin -me，成功的话说明me region解锁成功。
+
+exit后进入系统，管理员运行Intel Flash Programming Tool，输入fptw64 -d me.bin -me尝试导出me region，成功的话说明me region解锁成功。
 
 6） 用UEFITool打开H11STXC7.20 BIOS，Intel image→ME region右键Extract as is...，另存11.6版的ME region --me_fix.bin，注意检查大小是1.98M的。
 
@@ -39,4 +41,7 @@ exit后进入系统，管理员运行Intel Flash Programming Tool，输入fptw64
 
 8） 进入grub，输入命令setup_var 0x28 0x00，禁用Me FW Image Re-Flash，修改后可以用setup_var 0x28查看值是否是0x00即禁用
 
-9） 重启，打开FPT，输入fptw64 -greset重置ME
+
+至此，ME降级完成。后面可以用MEInfo和MEManuf检查ME的运行状态。
+
+9） 重启，打开FPT，输入fptw64 -greset重置ME ？
