@@ -26,7 +26,7 @@ exit后进入系统，管理员运行Intel Flash Programming Tool，输入fptw64
 
 9） 管理员运行FPT，输入fptw64 -greset重置，重启
 
-10） 进入windows后可以管理员运行MEInfo和MEManuf检查ME的运行状态。
+O） 进入windows后可以管理员运行MEInfo和MEManuf检查ME的运行状态。
 命令分别是“MEInfoWin64 -verbose”和“MEManufWin64 -verbose”
-
- 注：Intel FPT、MEInfo和MEManuf工具在Intel CSME System Tools v11 r6.rar里。
+在修改0x28和0x29进系统后，可以随时用这些命令检查ME的状态
+注：Intel FPT、MEInfo和MEManuf工具在Intel CSME System Tools v11 r6.rar里。
