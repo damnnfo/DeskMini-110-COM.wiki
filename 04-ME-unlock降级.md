@@ -14,7 +14,7 @@ Advanced→PCH-FW Configuration→Firwmware Update Configuration下查看Me FW I
 输入命令setup_var 0x28，返回值是0X00，即默认禁用Me FW Image Re-Flash；
 输入命令setup_var 0x29，返回值是0X01，即默认启用Local FW Update；
 
-连续输入命令setup_var 0x28 0x01和setup_var 0x29 0x01启用Me FW Image Re-Flash；注意单独输入命令setup_var 0x28 0x01是不行的。
+**连续输入命令setup_var 0x28 0x01和setup_var 0x29 0x01**启用Me FW Image Re-Flash；注意单独输入命令setup_var 0x28 0x01是不行的。
 
 exit后进入系统，管理员运行Intel Flash Programming Tool，输入fptw64 -d me.bin -me尝试导出me region，成功的话说明me region解锁成功。
 
@@ -22,7 +22,7 @@ exit后进入系统，管理员运行Intel Flash Programming Tool，输入fptw64
 
 7） 管理员运行FPT，输入fptw64 -me -f me_fix.bin写入提取的旧版ME，重启
 
-8） 进入grub，连续输入命令setup_var 0x28 0x00和setup_var 0x29 0x01来禁用Me FW Image Re-Flash，exit
+8） 进入grub，**连续输入命令setup_var 0x28 0x00和setup_var 0x29 0x01**来禁用Me FW Image Re-Flash，exit
 
 9） 先确认me状态，再管理员运行FPT，输入fptw64 -greset重置，重启
 
