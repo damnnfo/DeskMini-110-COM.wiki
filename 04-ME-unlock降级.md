@@ -11,7 +11,7 @@ Advanced→PCH-FW Configuration→Firwmware Update Configuration下查看Me FW I
 返回结果“One Of: Me FW Image Re-Flash, VarStoreInfo (VarOffset/VarName): 0x28, VarStore: 0x1, QuestionId: 0x11D, Size: 1, Min: 0x0, Max 0x1, Step: 0x0 {05 91 E3 03 E4 03 1D 01 01 00 28 00 10 10 00 01 00}”，这里0x28就是我们要修改的变量地址，默认值0x00禁用、0x01是启用。
 
 5）下载网盘里的efi boot (grub)，解压缩放在U盘根目录下(\efi\boot\bootx64.efi)，重启电脑进入grub：
-输入命令setup_var 0x28，返回值是0X00，即默认禁用Me FW Image Re-Flash。
+输入命令setup_var 0x28查询，返回值是0X00，即默认禁用Me FW Image Re-Flash。
 
 **连续输入两条命令setup_var 0x28 0x01回车和reboot回车**启用Me FW Image Re-Flash。执行该命令后第一次重启立即生效，但第二次重启就会恢复上锁的状态。
 
