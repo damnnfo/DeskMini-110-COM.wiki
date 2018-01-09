@@ -22,7 +22,7 @@ O） 进入windows后可以管理员运行MEInfo和MEManuf检查ME的运行状�
 命令分别是“**MEInfoWin64 -verbose**”和“**MEManufWin64 -verbose**”。
 在修改IFR变量0x28和0x29进系统后，可以随时用这些命令检查ME的状态
 
-**解锁ME后，你也可以通过AFUWIN或Instant Flash等工具刷7.20的BIOS来实现降级ME。**
+**解锁ME后，你也可以通过Instant Flash等工具刷7.20的BIOS来实现降级ME。**
 可能这样更适合新手，就不用看下面用Intel FPT工具的教程了。
 
 6） 用UEFITool打开H11STXC7.20 BIOS，Intel image→ME region右键Extract as is...，另存11.6版的ME region为me_fix.bin，注意检查大小是1.98M的。
