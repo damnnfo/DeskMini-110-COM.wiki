@@ -33,3 +33,4 @@ O） 进入windows后可以管理员运行MEInfo和MEManuf检查ME的运行状�
 注：Intel FPT、MEInfo和MEManuf工具在Intel CSME System Tools v11 r6.rar里。
 
 **解锁ME后，你也可以通过AFUWIN或Instant Flash等工具刷7.20的BIOS来实现降级ME。**
+可能这样更适合新手。
