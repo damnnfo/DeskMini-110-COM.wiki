@@ -19,7 +19,7 @@ Advanced→PCH-FW Configuration→Firwmware Update Configuration下查看Me FW I
 exit后进入系统，管理员运行Intel Flash Programming Tool，输入fptw64 -d me.bin -me尝试导出me region，成功的话说明me region解锁成功。
 
 O） 进入windows后可以管理员运行MEInfo和MEManuf检查ME的运行状态。
-命令分别是“**MEInfoWin64 -verbose**”和“**MEManufWin64 -verbose**”
+命令分别是“**MEInfoWin64 -verbose**”和“**MEManufWin64 -verbose**”。
 在修改0x28和0x29进系统后，可以随时用这些命令检查ME的状态
 
 **解锁ME后，你也可以通过AFUWIN或Instant Flash等工具刷7.20的BIOS来实现降级ME。**
