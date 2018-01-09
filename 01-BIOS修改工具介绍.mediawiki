@@ -15,7 +15,7 @@ UEFI 全称为 unified extensible firmware interface（统一可扩展固件接�
 
 6）        UEFI GOP(Graphic Output Protocol)，图形输出协议驱动程序，通用
 
-7）        VBIOS 视频BIOS，Intel核显会用到，不同型号主板不通用（例如主板显卡输出接口不同）
+7）        VBIOS 视频BIOS，Intel核显会用到，不同型号主板不通用（主板显卡输出接口不同）
 
 8）        Intel Management Engine(Intel ME)英特尔管理引擎，100/200系主板的ME固件版本都是v11.x。一般情况下，不建议手动升级ME固件。
 
