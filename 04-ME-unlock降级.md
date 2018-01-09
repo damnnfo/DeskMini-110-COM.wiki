@@ -14,23 +14,16 @@ Advanced→PCH-FW Configuration→Firwmware Update Configuration下查看Me FW I
 输入命令setup_var 0x28，返回值是0X00，即默认禁用Me FW Image Re-Flash；
 输入命令setup_var 0x29，返回值是0X01，即默认启用Local FW Update。
 
-**连续输入两条命令setup_var 0x28 0x01和setup_var 0x29 0x01**启用Me FW Image Re-Flash；注意单独输入命令setup_var 0x28 0x01是不行的。如果一次不行，就重启重复这一步骤。
+**连续输入两条命令setup_var 0x28 0x01回车和setup_var 0x29 0x01回车**启用Me FW Image Re-Flash；注意单独输入命令setup_var 0x28 0x01是不行的。执行该命令后第一次重启立即生效，但第二次重启就会恢复上锁的状态。
 
-exit后进入系统，管理员运行Intel Flash Programming Tool，输入fptw64 -d me.bin -me尝试导出me region，成功的话说明me region解锁成功。
+第一次重启进BIOS，到芯片组高级设置查看ME版本，如果是0.0.0.0说明解锁成功；
+插上有官方7.20 BIOS的U盘，进到工具InstantFlash更新BIOS，根据提示操作。
+完成后再进到BIOS里查看ME的版本，降级成功显示的版本是11.6。
+
+可能这样更适合新手，就不用看下面用Intel FPT工具的教程了。
 
 O） 进入windows后可以管理员运行MEInfo和MEManuf检查ME的运行状态。
 命令分别是“**MEInfoWin64 -verbose**”和“**MEManufWin64 -verbose**”。
 在修改IFR变量0x28和0x29进系统后，可以随时用这些命令检查ME的状态
-
-**解锁ME后，你也可以通过Instant Flash等工具刷7.20的BIOS来实现降级ME。**
-可能这样更适合新手，就不用看下面用Intel FPT工具的教程了。
-
-6） 用UEFITool打开H11STXC7.20 BIOS，Intel image→ME region右键Extract as is...，另存11.6版的ME region为me_fix.bin，注意检查大小是1.98M的。
-
-7） 管理员运行FPT，输入fptw64 -me -f me_fix.bin写入提取的旧版ME，重启
-
-8） 进入grub，**连续输入两条命令setup_var 0x28 0x00和setup_var 0x29 0x01**来禁用Me FW Image Re-Flash，exit
-
-9） 先确认me状态，再管理员运行FPT，输入fptw64 -greset重置，重启
 
 注：Intel FPT、MEInfo和MEManuf工具在Intel CSME System Tools v11 r6.rar里。
