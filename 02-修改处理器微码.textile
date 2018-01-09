@@ -10,3 +10,4 @@ C）再选择刚才导出的06EB.bin，按CPU Patch->Patch file->Insert a Patch 
 D）另存为H11STXC7.20mod.rom
 
 注意，修改后的BIOS只支持KBL和CFL处理器，如果要支持SKL、请自行修改。
+"微码仓库":https://www.win-raid.com/t3355f47-Intel-AMD-amp-VIA-CPU-Microcode-Repositories.html
