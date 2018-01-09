@@ -2,7 +2,7 @@ Deskmini 110的BIOS ROM是8MB的，结构是Flash_Descriptor_region 4KB + GbE_re
 
 UEFI 全称为 unified extensible firmware interface（统一可扩展固件接口）
 
-1）        MMTool_5.07修改版， Win10下菜单正常显示（原版因为兼容性问题，在Win10系统菜单显示不完整）—用于修改AMI BIOS的官方工具
+1）        MMTool_5.07修改版， Win10下菜单基本显示完整（Win7系统建议用原版，因为修改版有小bug、Option ROM显示不完整）—用于修改AMI BIOS的官方工具
 
 2）        UEFITool_0.22.1，图形化BIOS工具—实现数据可视化和编辑的映像文件输入     
 
