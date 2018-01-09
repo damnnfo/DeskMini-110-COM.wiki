@@ -29,7 +29,7 @@ O） 进入windows后可以管理员运行MEInfo和MEManuf检查ME的运行状�
 
 7） 管理员运行FPT，输入fptw64 -me -f me_fix.bin写入提取的旧版ME，重启
 
-8） 进入grub，**连续输入命令setup_var 0x28 0x00和setup_var 0x29 0x01**来禁用Me FW Image Re-Flash，exit
+8） 进入grub，**连续输入两条命令setup_var 0x28 0x00和setup_var 0x29 0x01**来禁用Me FW Image Re-Flash，exit
 
 9） 先确认me状态，再管理员运行FPT，输入fptw64 -greset重置，重启
 
