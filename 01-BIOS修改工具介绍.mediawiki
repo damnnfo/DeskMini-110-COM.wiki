@@ -10,7 +10,7 @@ UEFI 全称为 unified extensible firmware interface（统一可扩展固件接�
 
 4）        VBIOS_and_BSF.7z—各版本的VBIOS data和对应的脚本文件
 
-5）        MicroCode微码—通用文件，定义分别是06E3 Sky lake、06E9 Kaby lake、06EB Coffee lake
+5）        MicroCode微码—通用文件，例如06E3 Sky lake、06E9 Kaby lake、06EB Coffee lake
            可用CPU-Z查看，6代表系列、E代表型号、9代表步进
 
 6）        UEFI GOP(Graphic Output Protocol)，图形输出协议驱动程序，通用
