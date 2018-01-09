@@ -20,9 +20,9 @@ Advanced→PCH-FW Configuration→Firwmware Update Configuration下查看Me FW I
 插上有官方7.20 BIOS的U盘，进到工具InstantFlash更新BIOS，根据提示操作。
 完成后再进到BIOS里查看ME的版本，降级成功显示的版本是11.6。
 
-可能这样更适合新手，就不用看下面用Intel FPT工具的教程了。
+这样更适合新手，风险低操作也简单。
 
-O） 进入windows后可以管理员运行MEInfo和MEManuf检查ME的运行状态。
+6） 进入windows后可以管理员运行MEInfo和MEManuf检查ME的运行状态。
 命令分别是“**MEInfoWin64 -verbose**”和“**MEManufWin64 -verbose**”。
 在修改IFR变量0x28和0x29进系统后，可以随时用这些命令检查ME的状态
 
