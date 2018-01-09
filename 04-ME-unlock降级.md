@@ -18,6 +18,9 @@ Advanced→PCH-FW Configuration→Firwmware Update Configuration下查看Me FW I
 
 exit后进入系统，管理员运行Intel Flash Programming Tool，输入fptw64 -d me.bin -me尝试导出me region，成功的话说明me region解锁成功。
 
+**解锁ME后，你也可以通过AFUWIN或Instant Flash等工具刷7.20的BIOS来实现降级ME。**
+可能这样更适合新手。
+
 6） 用UEFITool打开H11STXC7.20 BIOS，Intel image→ME region右键Extract as is...，另存11.6版的ME region为me_fix.bin，注意检查大小是1.98M的。
 
 7） 管理员运行FPT，输入fptw64 -me -f me_fix.bin写入提取的旧版ME，重启
@@ -31,6 +34,3 @@ O） 进入windows后可以管理员运行MEInfo和MEManuf检查ME的运行状�
 在修改0x28和0x29进系统后，可以随时用这些命令检查ME的状态
 
 注：Intel FPT、MEInfo和MEManuf工具在Intel CSME System Tools v11 r6.rar里。
-
-**解锁ME后，你也可以通过AFUWIN或Instant Flash等工具刷7.20的BIOS来实现降级ME。**
-可能这样更适合新手。
