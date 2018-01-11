@@ -23,6 +23,6 @@ Advanced→PCH-FW Configuration→Firwmware Update Configuration下查看Me FW I
 
 6） 进入windows后可以管理员运行MEInfo和MEManuf检查ME的运行状：
 命令分别是“**MEInfoWin64 -verbose**”和“**MEManufWin64 -verbose**”；
-可以随时用这些命令检查ME的状态。
+当ME异常时可以用上面输出信息来诊断。
 
 注：Intel FPT、MEInfo和MEManuf工具在Intel CSME System Tools v11 r6.rar里。
