@@ -24,4 +24,4 @@ UEFI 全称为 unified extensible firmware interface（统一可扩展固件接�
 9）        AFUWIN，AMI官方的BIOS刷新工具，可以在Windows下备份或刷写BIOS，建议新手用。
           https://ami.com/ami_downloads/Aptio_V_AMI_Firmware_Update_Utility.zip
 
-10）       Intel Flash Programming Tool（FPT），英特尔出品的general SPI software flasher，很好很强大。
+10）       Intel Flash Programming Tool（FPT），英特尔出品的general SPI software flasher。
