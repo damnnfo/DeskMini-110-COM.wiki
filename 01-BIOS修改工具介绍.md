@@ -1,5 +1,5 @@
 Deskmini 110的BIOS ROM是8MB的，结构是Flash_Descriptor_region 4KB + GbE_region 8KB + ME_region 1.9XMB + BIOS_region 6MB。
-
+![1](https://files.homepagemodules.de/b602300/secure/ZjQzITlXdC8xeTZSNS44Y3A0MiE0VzQvMnkzUm4uN2NfNG0hRldRL0F5SlJELmFjZzQistgleich.png/0ed3c1404bb838d42685a990b3eb158b/5a59568c/ae9b8a.png)
 
 UEFI 全称为 unified extensible firmware interface（统一可扩展固件接口）
 
