@@ -21,9 +21,9 @@ BIOS刷新完成后再自动重启，然后进到BIOS里查看ME的版本，降�
 
 这适合新手，风险低操作也简单。
 
-6） 进入windows后可以管理员运行MEInfo和MEManuf检查ME的运行状：
+6） 进入windows后可以管理员运行MEInfo和MEManuf来检查ME的运行状态：
 命令分别是“**MEInfoWin64 -verbose**”和“**MEManufWin64 -verbose**”；
-当ME异常时可以用上面输出信息来诊断。
+当ME异常时可以用上面的输出信息来诊断。
 
 注：Intel FPT、MEInfo和MEManuf工具在Intel CSME System Tools v11 r6.rar里。
 
