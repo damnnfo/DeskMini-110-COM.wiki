@@ -6,10 +6,10 @@ https://downloadcenter.intel.com/download/27431/Linux-Processor-Microcode-Data-F
 下载解压缩，找到microcode.dat并放到MC Extractor目录下，CMD运行MCE microcode.dat -cont即可。
 
 B）下载deskmini的BIOS 7.20版，用MMTool_5.07打开bios rom，
-先在CPU Patch选项卡选中CPU ID 06E3项，按CPU Patch->Delete a Patch Data->Apply操作，选中CPU ID 06E3项删除对SKL处理器的支持；
-因为该BIOS只能存放2个处理器微码。
+先在CPU Patch选项卡选中CPU ID 06E3项，按CPU Patch->Delete a Patch Data->Apply操作，删除06E3项即对SKL处理器的支持；
+因为该BIOS默认只允许存放2个处理器微码。
 
-C）再选择刚才导出的06EB.bin，按CPU Patch->Patch file->Insert a Patch Data->Apply，添加对Cfl处理器的支持；
+C）再选择刚才导出的06EB.bin，按CPU Patch->Patch file->Insert a Patch Data->Apply，添加06EB项即对Cfl处理器的支持；
 
 D）另存为H11STXC7.20mod.rom
 
