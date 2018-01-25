@@ -22,7 +22,7 @@ E）用Winhex打开H11STXC7.20mod.rom，查找文本“_FIT_”，我们看到�
 那么第二个微码的正确地址E77A80h用WinHex写入方式是8082E7->807AE7，保存
 !http://i64.tinypic.com/rt0nl4.png!
 
-F）用UEFITool_A45打开修改好的bios查看FIT现在就是正常的，再用MMTool检查也OK。   
+F）用UEFITool_A45打开修改好的bios查看FIT、现在就是正常的，再用MMTool检查也OK。   
 !http://i64.tinypic.com/v8ewyh.png!
 
 注意，修改后的BIOS只支持KBL和CFL处理器，如果要支持SKL、请自行修改。
