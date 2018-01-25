@@ -37,9 +37,9 @@ G）用UEFITool打开E7996IMS.2F0，查找GUID 17088572-377F-44EF-8F4E-B09FFF46A
 
 H）用WinHex打开E7996IMS.2F0mod.rom，按Wiki 02 修改处理器微码MMTool篇来修复FIT中的变量地址
 
-第二个微码正确地址为FB23D0h+17C00h=FC9FD0h，按镜像法从右到左读取WinHex修改原值D0A3FC为D09FFC
+第二个微码正确地址为FB23D0h+17C00h=FC9FD0h，按镜像法从右到左WinHex修改原值D0A3FC为D09FFC
 
-第三个微码正确地址为FB23D0h+17C00h+17800h=FE17D0h，按镜像法从右到左读取WinHex修改原值D01BFE为D017FE，保存。
+第三个微码正确地址为FB23D0h+17C00h+17800h=FE17D0h，按镜像法从右到左WinHex修改原值D01BFE为D017FE，保存。
 ![](http://i63.tinypic.com/25ggymf.png)
 
 I）用UEFITool_A45打开修改好的bios查看FIT，用MMTool打开查看CPU Patch验证。
