@@ -17,15 +17,16 @@ D）另存为H11STXC7.20mod.rom；如果替换的第一个微码与原来的微�
 
 因为替换的第一个微码cpu906E9_plat2A_ver00000070_2017-08-09_PRD_93EB3C4D.bin大小是96256 Bytes（94 kB）转换为16进制后值为17800h；接着用Win程序员计算器计算E60280h+17800h=E77A80h，那么第二个微码的正确地址应该是E77A80h。
 
-E）用Winhex打开H11STXC7.20mod.rom，查找文本“_FIT_”，我们看到两个微码的地址分别是8002E6和8082E7，
-因为WinHex读取16进制是镜像的，第二个微码原地址在WinHex里是8082E7（从右到左读取E78280h），那么正确地址E77A80h的WinHex写入方式是8082E7->807AE7。
+E）用Winhex打开H11STXC7.20mod.rom，查找文本“_FIT_”，我们看到两个微码的地址分别是8002E6和8082E7。
+因为WinHex读取16进制是镜像的，第一个微码地址在WinHex里是8002E6（从右到左读取E60280h），
+那么第二个微码的正确地址E77A80h用WinHex写入方式是8082E7->807AE7，保存
 !http://i64.tinypic.com/rt0nl4.png!
 
-F）保存后用UEFITool_A45查看FIT就是正常的，再用MMTool检查也OK。   
+F）用UEFITool_A45打开修改好的bios查看FIT现在就是正常的，再用MMTool检查也OK。   
 !http://i64.tinypic.com/v8ewyh.png!
 
 注意，修改后的BIOS只支持KBL和CFL处理器，如果要支持SKL、请自行修改。
-微码并不一定最新的就是最好的，因为因特二：
+微码并不一定最新的就是最好的，因特二自己打脸：
 https://newsroom.intel.com/wp-content/uploads/sites/11/2018/01/microcode-update-guidance.pdf
 
 "微码仓库":https://www.win-raid.com/t3355f47-Intel-AMD-amp-VIA-CPU-Microcode-Repositories.html
