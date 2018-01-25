@@ -13,11 +13,11 @@ C）再选择刚才导出的06EB.bin，按CPU Patch->Patch file->Insert a Patch 
 
 D）另存为H11STXC7.20mod.rom；如果替换的第一个微码与原来的微码大小不同，那么在原FIT表里第二个微码的地址就是错的。
 在本例中，用UEFITool_A45打开BIOS ROM查看微码，在右上角Information->Data memory address查到微码地址是E60280h，底部FIT->Address也可以看到第一个微码的地址是E60280h、第二个微码的地址是E78280h。
-
+!http://i64.tinypic.com/v8ewyh.png!
 因为替换的第一个微码cpu906E9_plat2A_ver00000070_2017-08-09_PRD_93EB3C4D.bin大小是96256 Bytes（94 kB）转换为16进制后值为17800h；接着用Win程序员计算器计算E60280h+17800h=E77A80h，那么第二个微码的正确地址应该是E77A80h。
 用Winhex打开H11STXC7.20mod.rom，查找文本“_FIT_”，我们看到两个微码的地址分别是8002E6和8082E7，
 因为Winhex 16进制读取是镜像的，从右到左读取第二个微码地址8082E7即E78280h，那么正确地址E77A80h写入值为807AE7。
-
+!http://i64.tinypic.com/rt0nl4.png!
 保存后用UEFITool_A45查看FIT就是正常的，再用MMTool检查也OK。   
 
 注意，修改后的BIOS只支持KBL和CFL处理器，如果要支持SKL、请自行修改。
