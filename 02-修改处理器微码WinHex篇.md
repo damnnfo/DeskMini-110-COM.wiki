@@ -2,7 +2,7 @@
 
 导出的微码Raw文件{17088572-377F-44EF-8F4E-B09FFF46A070}，它的结构是微码1+微码2+微码X...+MPDT尾部（4D504454000100001000000000001000h）；你不能改变原Raw文件的大小，太大只能删掉一个微码或者换较小的旧微码，太小的话可以在最后一个微码后面用FFh填充。
 
-接下来以微星H110M-PRO-VD为例介绍如何用WinHex修改微码。
+接下来以微星H110M-PRO-VD为例介绍如何用WinHex修改微码：
 
 A）用UEFITool_A45打开E7996IMS.2F0，在FIT->Address选中一个微码双击进入微码模块，右键Extract body...另存为File_Raw_Microcode_body.raw，大小是284kB
 
