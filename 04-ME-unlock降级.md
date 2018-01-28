@@ -18,7 +18,7 @@ Advanced→PCH-FW Configuration→Firwmware Update Configuration下查看Me FW I
 
 第一次重启立即按F2进BIOS，到“高级\芯片组配置”查看ME FW Version版本，如果是0.0.0.0说明解锁成功；
 ![](http://i63.tinypic.com/s6supv.jpg)
-插上有官方7.20 BIOS的U盘，进到工具InstantFlash更新BIOS，根据提示操作（因为要更新ME会自动重启）。
+继续插上有官方7.20 BIOS的U盘，进到工具InstantFlash更新BIOS，根据提示操作（因为要更新ME会自动重启）。
 ![](http://i66.tinypic.com/1zee9ug.jpg)
 BIOS刷新完成后再自动重启，然后进到BIOS里查看ME的版本，降级成功显示的ME版本是11.6.0.1126。
 
