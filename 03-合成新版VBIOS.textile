@@ -22,6 +22,7 @@ vbios（也可以用UEFITool查找GUID C5A4306E-E247-4ECD-A9D8-5B1985D3DCDA后�
 8）用IBMP打开1054文件夹下的vbios模板“skl_1054.dat”和对应版本的BSF-script “skl_1054.bsf”
 
 9）在IBMP菜单里"BIOS Setting -> Apply All"选择刚才修改的transfer.ssf合并后，另存为vbios1054.bin
+!http://i67.tinypic.com/2qvs590.png!
 
 10）用winhex打开修改后的vbios1054.bin检查$VBT起的字段
 
