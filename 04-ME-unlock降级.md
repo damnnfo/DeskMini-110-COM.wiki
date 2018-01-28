@@ -13,10 +13,13 @@ Advanced→PCH-FW Configuration→Firwmware Update Configuration下查看Me FW I
 5）下载网盘里的efi boot (grub)，解压缩放在U盘根目录下(\efi\boot\bootx64.efi)，重启电脑进入grub：
 输入命令setup_var 0x28查询，返回值是0x00，即默认禁用Me FW Image Re-Flash。
 
-**输入命令setup_var 0x28 0x01回车后启用Me FW Image Re-Flash和reboot回车后重启**。执行命令后第一次重启ME解锁立即生效，但第二次重启就会恢复上锁的状态。
+**先输入命令setup_var 0x28 0x01回车后启用Me FW Image Re-Flash，再输入reboot回车后重启**。执行命令后第一次重启ME解锁立即生效，但第二次重启就会恢复上锁的状态。
+![](http://i64.tinypic.com/r89x02.jpg)
 
 第一次重启立即按F2进BIOS，到“高级\芯片组配置”查看ME FW Version版本，如果是0.0.0.0说明解锁成功；
+![](http://i63.tinypic.com/s6supv.jpg)
 插上有官方7.20 BIOS的U盘，进到工具InstantFlash更新BIOS，根据提示操作（因为要更新ME会自动重启）。
+![](http://i66.tinypic.com/1zee9ug.jpg)
 BIOS刷新完成后再自动重启，然后进到BIOS里查看ME的版本，降级成功显示的ME版本是11.6.0.1126。
 
 这适合新手，风险低操作也简单。
