@@ -1,9 +1,11 @@
 本文以华擎Deskmini H110M STX COM为例
 
-1) 用MMTool打开主板bios文件“H11STXC7.20”，点击Option ROM选项卡选中Device Id 406这一项，提取vbios保存为vbios.bin。
+1) 用MMTool打开主板bios文件“H11STXC7.20”，点击Option ROM选项卡选中Device Id 406这一项，提取
+vbios（也可以用UEFITool查找GUID C5A4306E-E247-4ECD-A9D8-5B1985D3DCDA后导出）保存为vbios.bin。
 
 2) 用winhex打开vbios.bin，搜索$VBT起的字段，即可确认主板平台和版本号等
    例如$VBT SKYLAKE，Build Number: 1039等
+!http://i64.tinypic.com/k1pdhw.png!
 
 3）解压缩VBIOS_and_BSF.7z和BMPv2_67PV_External.7z，安装Intel BMP工具
 
@@ -13,7 +15,8 @@
 
 6）接着在IBMP菜单里"BIOS Setting -> Save All"保存当前vbios配置为"transfer.ssf"后，菜单里点关闭
 
-7）用文本编辑器（例如EmEditor）打开transfer.ssf，查找含“STRING $Signon”这一行，删除该行，保存
+7）用文本编辑器（例如Notepad2-mod）打开transfer.ssf，查找含“STRING $Signon”这一行，删除该行后保存
+!http://i67.tinypic.com/2iqhe2a.png!
 
 8）用IBMP打开1054文件夹下的vbios模板“skl_1054.dat”和对应版本的BSF-script “skl_1054.bsf”
 
