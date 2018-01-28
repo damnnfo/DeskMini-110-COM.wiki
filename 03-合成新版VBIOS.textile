@@ -15,7 +15,7 @@ vbios（也可以用UEFITool查找GUID C5A4306E-E247-4ECD-A9D8-5B1985D3DCDA后�
 
 6）接着在IBMP菜单里"BIOS Setting -> Save All"保存当前vbios配置为"transfer.ssf"后，菜单里点关闭
 
-7）用文本编辑器（例如Notepad2-mod）打开transfer.ssf，查找含“STRING $Signon Intel”这一行，删除该行后保存
+7）用文本编辑器（例如Notepad2-mod）打开transfer.ssf，查找含“STRING $Signon Intel”的这一行，删除该行后保存
 <pre><code>STRING $Signon Intel(R) SKL/KBL Mobile/Desktop PCI Accelerated SVGA BIOS\r\nBuild Number: 1039 PC 14.34  03/18/2016  02:56:01\r\nDECOMPILATION OR DISASSEMBLY PROHIBITED\r\n</code></pre>
 !http://i67.tinypic.com/2iqhe2a.png!
 
