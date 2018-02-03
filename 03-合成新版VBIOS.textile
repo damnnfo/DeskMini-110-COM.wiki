@@ -11,7 +11,7 @@ vbios（也可以用UEFITool查找GUID C5A4306E-E247-4ECD-A9D8-5B1985D3DCDA后�
 
 4）从VBIOS_and_BSF\SKLKBL提取1039和1054文件夹
 
-5）用IBMP打开vbios.bin和对应版本的BSF-script “skl_1039.bsf”
+5）用IBMP打开vbios.bin（Binary Data File）和对应版本的skl_1039.bsf（BMP Script File）
 
 6）接着在IBMP菜单里"BIOS Setting -> Save All"保存当前vbios配置为"transfer.ssf"后，菜单里点关闭
 
