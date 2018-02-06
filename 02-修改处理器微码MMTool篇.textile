@@ -11,9 +11,9 @@ B）下载deskmini的BIOS 7.20版，用MMTool_5.07打开bios rom，
 
 C）再选择刚才导出的06EB.bin，按CPU Patch->Patch file->Insert a Patch Data->Apply，添加06EB项即对Cfl处理器的支持；
 
-D）另存为H11STXC7.20mod.rom；最新的MMTool_5.02.0024会自动修正FIT，不需要手动更正。
+D）另存为H11STXC7.20mod.rom；最新的MMTool_5.02.0024会自动修正FIT里的微码地址，不需要手动更正了。
 
-用旧版mmtool_5.00.0007才需要修正FIT：
+用旧版mmtool_5.00.0007才需要修正FIT里的微码地址：
 E）如果替换的第一个微码与原来的微码大小不同，那么在原FIT表里第二个微码的地址就是错的。
 在本例中，用UEFITool_A45打开BIOS ROM查看微码，在右上角Information->Data memory address查到微码地址是E60280h，底部FIT->Address也可以看到第一个微码的地址是E60280h、第二个微码的地址是E78280h。
 !http://i68.tinypic.com/256so7r.png!
