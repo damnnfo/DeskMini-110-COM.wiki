@@ -4,25 +4,29 @@ Deskmini 110的BIOS ROM是8MB的，结构是Flash_Descriptor_region 4KB + GbE_re
 
 UEFI 全称为 unified extensible firmware interface（统一可扩展固件接口）
 
-1）        MMTool_V5.02.0024，MMTool_V5.02.0024_Win10是替换雅黑字体让软件界面完整显示（Win10中文系统下）的版本
-![](http://i67.tinypic.com/9sctvq.png)
+1）MMTool_V5.02.0024，MMTool_V5.02.0024_Win10是替换雅黑字体让软件界面完整显示（Win10中文系统下）的版本
+                       
+   MMTool版本号解释：首位5代表平台，5.02是开发分支，24是Build number；这版自带python bytecode所以体积变大了。
+   ![](http://i67.tinypic.com/9sctvq.png)
 
-2）        UEFITool_0.22.1，图形化的BIOS编辑工具，目前UEFITool New Engine更适合查看和提取  
+2）UEFITool_0.22.1，图形化的BIOS编辑工具，目前UEFITool New Engine更适合查看和提取  
 
-3）        Intel® Binary Modification Program 2.67e PV—官方的二进制修改工具
+3）Intel® Binary Modification Program 2.67e PV—官方的二进制修改工具
 
-4）        VBIOS_and_BSF.7z—各版本的VBIOS data和对应的脚本文件
+4）VBIOS_and_BSF.7z—各版本的VBIOS data和对应的脚本文件
 
-5）        MicroCode微码—这里通用，例如06E3 Sky lake、06E9 Kaby lake、06EB Coffee lake
-           可用CPU-Z查看，6代表系列、E代表型号、9代表步进
+5）MicroCode微码—这里通用，例如06E3 Sky lake、06E9 Kaby lake、06EB Coffee lake
+   
+  可用CPU-Z查看，6代表系列、E代表型号、9代表步进
 
-6）        UEFI GOP(Graphic Output Protocol)，图形输出协议驱动程序，这里通用
+6）UEFI GOP(Graphic Output Protocol)，图形输出协议驱动程序，这里通用
 
-7）        VBIOS视频BIOS，Intel核显会用到，不同型号主板不通用（例如集成显卡的输出接口不同）
+7）VBIOS视频BIOS，Intel核显会用到，不同型号主板不通用（例如集成显卡的输出接口不同）
 
-8）        Intel Management Engine(Intel ME)英特尔管理引擎，100/200系主板的ME固件版本都是v11.x；这里推荐的ME版本是11.6~11.7。
+8）Intel Management Engine英特尔管理引擎，100/200系主板的ME固件版本都是v11.x；这里推荐的ME版本是11.6~11.7。
 
-9）        AFUWIN，AMI官方的BIOS刷新工具，可以在Windows下备份或刷写BIOS，建议新手用。
-          https://ami.com/ami_downloads/Aptio_V_AMI_Firmware_Update_Utility.zip
+9）AFUWIN，AMI官方的BIOS刷新工具，可以在Windows下备份或刷写BIOS，建议新手用。
+   
+   官方下载链接https://ami.com/ami_downloads/Aptio_V_AMI_Firmware_Update_Utility.zip
 
-10）       Intel Flash Programming Tool（FPT），英特尔出品的general SPI software flasher，请小心使用。
+10）Intel Flash Programming Tool（FPT），英特尔出品的general SPI software flasher，请小心使用。
