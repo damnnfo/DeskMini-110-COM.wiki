@@ -4,7 +4,7 @@ Deskmini 110的BIOS ROM是8MB的，结构是Flash_Descriptor_region 4KB + GbE_re
 
 UEFI 全称为 unified extensible firmware interface（统一可扩展固件接口）
 
-1）MMTool_V5.02.0024，MMTool_V5.02.0024_Win10是替换雅黑字体让软件界面完整显示（Win10中文系统下）的版本
+1）MMTool模块管理工具，MMTool_V5.02.0024_Win10是替换雅黑字体、让软件界面在Win10中文系统下完整显示的版本
                        
    MMTool版本号解释：首位5代表平台，5.02是开发分支，24是Build number；这版自带python bytecode所以体积变大了。
    ![](http://i67.tinypic.com/9sctvq.png)
