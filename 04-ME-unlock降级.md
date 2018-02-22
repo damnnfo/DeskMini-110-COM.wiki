@@ -22,7 +22,7 @@ Advanced→PCH-FW Configuration→Firwmware Update Configuration下查看Me FW I
 ![](http://i66.tinypic.com/1zee9ug.jpg)
 BIOS刷新完成后再自动重启，然后进到BIOS里查看ME的版本，降级成功显示的ME版本是11.6.0.1126。
 
-这样适合新手，风险低操作也简单；如果直接刷入7.20版去除安全校验的ROM，可以同时实现ME降级和修改版ROM的更新，一步到位。
+这样适合新手，风险低操作也简单；如果直接刷入7.20版去除安全校验的改版BIOS，可以同时实现ME降级和修改版ROM的更新，一步到位。
 
 6） 进入windows后可以管理员运行MEInfo和MEManuf来检查ME的运行状态：
 命令分别是“**MEInfoWin64 -verbose**”和“**MEManufWin64 -verbose**”；
