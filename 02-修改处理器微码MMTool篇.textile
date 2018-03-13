@@ -2,7 +2,7 @@ A）下载同品牌Z370主板的BIOS，用MMTool打开并提取Cfl处理器的�
 先在CPU Patch选项卡选中CPU ID 06EB项，按CPU Patch->Patch file（输入06EB.bin）->Extract a Patch Data->Apply操作，提取的微码另存为06EB.bin
 
 获得最新微码的另外一种方法：
-https://downloadcenter.intel.com/download/27431/Linux-Processor-Microcode-Data-File
+"Intel官方":https://downloadcenter.intel.com/download/27591/Linux-Processor-Microcode-Data-File
 下载解压缩，找到microcode.dat并放到MC Extractor目录下，CMD运行MCE microcode.dat -cont即可。
 
 B）下载deskmini的BIOS 7.20版，用MMTool打开bios rom，
