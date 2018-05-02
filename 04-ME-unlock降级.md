@@ -28,6 +28,6 @@ BIOS刷新完成后再自动重启，然后进到BIOS里查看ME的版本，降�
 命令分别是“**MEInfoWin64 -verbose**”和“**MEManufWin64 -verbose**”；
 当ME异常时可以用上面的输出信息来诊断。
 
-注：Intel FPT、MEInfo和MEManuf工具在Intel CSME System Tools v11 r6.rar里。
+注：Intel FPT、MEInfo和MEManuf工具在Intel CSME System Tools v11 r10.rar里。
 
 管理员CMD运行FWUpdLcl64 -f FW.bin即可在Windows更新ME固件、不用解锁，这里的FW.bin是stock固件不含配置信息，比从BIOS提取的ME固件小，例如网盘里的ME-consumer_11.6.0.1126.zip；此外升级ME固件前请务必用工具ME Analyzer确认ME固件版本，避免翻车。
