@@ -29,5 +29,5 @@ vbios（也可以用UEFITool查找GUID C5A4306E-E247-4ECD-A9D8-5B1985D3DCDA后�
 这里vbios的正确大小是64kB，后面可以用MMTool或UEFITool替换bios rom里的vbios。
 
 如果安装核显驱动时提示“此处理器类型不支持该安装程序包”，请安装Win10 1709或更新的版本；或者在设备管理器里手动安装驱动也可以。
-至于Win7下的核显驱动，七代U还有主板厂商的测试驱动或者修改inf方法，8代U目前还不行。
+至于Win7下的核显驱动，smxdiy论坛有。
 建议vbios采用1059或更高版本，才能支持后面新步进的U。
